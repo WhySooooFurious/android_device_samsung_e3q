@@ -29,3 +29,6 @@ PRODUCT_MODEL := SM-S928B
 PRODUCT_MANUFACTURER := Samsung
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
+# Sign the build with the release (platform) keys. The build
+# flavor stays userdebug.
+PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/platform
